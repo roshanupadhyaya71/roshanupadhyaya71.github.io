@@ -25,3 +25,6 @@ PUBLISH FREE WITH GITHUB PAGES
 
 NOTE
 This is a static HTML/CSS/JavaScript website. No backend or database is required.
+
+CONTACT EMAIL: roshanupadhyaya71@gmail.com
+Before publishing, replace the GitHub/LinkedIn placeholder links with your own profile links.
